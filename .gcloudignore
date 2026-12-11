@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+uv.lock
+.env
+.factory/
+.adk/
